@@ -1,0 +1,13 @@
+{
+  "name": "ai-mentor",
+  "version": "0.1.0",
+  "description": "A Claude Code plugin that embeds explanation, decision-making, and deliberate practice into AI-assisted coding.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "hooks/session-start.sh"
+      }
+    ]
+  }
+}
